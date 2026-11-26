@@ -1,0 +1,13 @@
+{
+  "runtime": "start",
+  "project": {
+    "name": "UI/UX Design",
+    "basePublicIdentifier": "1fd5e541cefbfc6a"
+  },
+  "integrations": {
+    "github": {
+      "type": "github",
+      "connectionId": "svc_590142"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+.output/
+.env
+src/
+public/
+components/
+*.tar.gz
+.tanstack/

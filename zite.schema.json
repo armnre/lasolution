@@ -1,0 +1,242 @@
+{
+  "tables": [
+    {
+      "id": "t5kQwYjiDHh",
+      "sdkName": "inquiries",
+      "name": "Inquiries",
+      "primaryFieldId": "ffNz5JMfcy4",
+      "fields": [
+        {
+          "id": "ffNz5JMfcy4",
+          "sdkName": "customerName",
+          "definition": {
+            "name": "Customer Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f5QiegA9WKr",
+          "sdkName": "mobile",
+          "definition": {
+            "name": "Mobile",
+            "type": "phone_number",
+            "template": {}
+          }
+        },
+        {
+          "id": "f6VZMedz3eU",
+          "sdkName": "requestType",
+          "definition": {
+            "name": "Request Type",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "6wtj",
+                  "label": "استعلام قیمت",
+                  "color": "orange"
+                },
+                {
+                  "value": "4HgU",
+                  "label": "مشاوره",
+                  "color": "blue"
+                },
+                {
+                  "value": "i9ov",
+                  "label": "بازدید",
+                  "color": "green"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "fmR7M3JCzMC",
+          "sdkName": "source",
+          "definition": {
+            "name": "Source",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "rxwA",
+                  "label": "صفحه تماس",
+                  "color": "purple"
+                },
+                {
+                  "value": "eWDB",
+                  "label": "صفحه محصول",
+                  "color": "orange"
+                },
+                {
+                  "value": "frbn",
+                  "label": "سبد استعلام",
+                  "color": "blue"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "fv4vkH2ezNu",
+          "sdkName": "product",
+          "definition": {
+            "name": "Product",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fiKfbqEx5AU",
+          "sdkName": "items",
+          "definition": {
+            "name": "Items",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f8Nv7z9hb5x",
+          "sdkName": "itemCount",
+          "definition": {
+            "name": "Item Count",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "fs6XhVKyAyV",
+          "sdkName": "pricedTotal",
+          "definition": {
+            "name": "Priced Total",
+            "type": "currency",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0,
+              "currencySymbol": "تومان"
+            }
+          }
+        },
+        {
+          "id": "ff2twng7G1E",
+          "sdkName": "message",
+          "definition": {
+            "name": "Message",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fqkio5xL7or",
+          "sdkName": "status",
+          "definition": {
+            "name": "Status",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "dB1F",
+                  "label": "جدید",
+                  "color": "orange"
+                },
+                {
+                  "value": "hn4k",
+                  "label": "در حال پیگیری",
+                  "color": "blue"
+                },
+                {
+                  "value": "2UNU",
+                  "label": "پاسخ داده شد",
+                  "color": "green"
+                },
+                {
+                  "value": "hsXo",
+                  "label": "بسته شد",
+                  "color": "gray"
+                }
+              ],
+              "defaultValue": "dB1F",
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "fwPchSDDbNe",
+          "sdkName": "submittedAt",
+          "definition": {
+            "name": "Submitted At",
+            "type": "created_at",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "fbh2cFzDhYv",
+          "sdkName": "adminNotes",
+          "definition": {
+            "name": "Admin Notes",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fujhbGx4YmP",
+          "sdkName": "priority",
+          "definition": {
+            "name": "Priority",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "cpRX",
+                  "label": "عادی",
+                  "color": "purple"
+                },
+                {
+                  "value": "eYL4",
+                  "label": "فوری",
+                  "color": "orange"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "fsL5fjNZEYs",
+          "sdkName": "followUpAt",
+          "definition": {
+            "name": "Follow Up At",
+            "type": "date",
+            "template": {
+              "dateFormat": "local"
+            }
+          }
+        },
+        {
+          "id": "f7S8aXmv2Qy",
+          "sdkName": "quotedAmount",
+          "definition": {
+            "name": "Quoted Amount",
+            "type": "currency",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0,
+              "currencySymbol": "تومان"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
