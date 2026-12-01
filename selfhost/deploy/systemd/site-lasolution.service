@@ -1,0 +1,27 @@
+[Unit]
+Description=Site lasolution (lasolution.ir + adminpanel)
+After=network.target postgresql.service
+Wants=postgresql.service
+
+[Service]
+User=site-lasolution
+Group=site-lasolution
+WorkingDirectory=/srv/sites/lasolution/current
+EnvironmentFile=/etc/sites/lasolution.env
+Environment=HOME=/srv/sites/lasolution/shared/home
+Environment=WORKER_DIR=/srv/sites/lasolution/current/worker
+ExecStart=/usr/bin/env node .output/server/index.mjs
+Restart=always
+RestartSec=3
+StartLimitIntervalSec=0
+MemoryMax=1G
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/srv/sites/lasolution/shared
+StandardOutput=append:/var/log/sites/lasolution.app.log
+StandardError=append:/var/log/sites/lasolution.app.log
+
+[Install]
+WantedBy=multi-user.target

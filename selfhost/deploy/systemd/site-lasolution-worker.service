@@ -1,0 +1,28 @@
+[Unit]
+Description=Site lasolution scraper + media worker
+After=network.target postgresql.service site-lasolution.service
+Wants=postgresql.service
+
+[Service]
+User=site-lasolution
+Group=site-lasolution
+WorkingDirectory=/srv/sites/lasolution/current/worker
+EnvironmentFile=/etc/sites/lasolution.env
+Environment=HOME=/srv/sites/lasolution/shared/home
+ExecStart=/usr/bin/env node index.mjs
+Restart=always
+RestartSec=5
+StartLimitIntervalSec=0
+MemoryMax=2G
+CPUQuota=300%
+Nice=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/srv/sites/lasolution/shared
+StandardOutput=append:/var/log/sites/lasolution.worker.log
+StandardError=append:/var/log/sites/lasolution.worker.log
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,15 @@
+{
+  "name": "lasolution-worker",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.18" },
+  "scripts": { "start": "node index.mjs" },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "pg": "^8.13.1",
+    "sharp": "^0.34.1"
+  },
+  "optionalDependencies": {
+    "puppeteer-core": "^24.10.0"
+  }
+}

@@ -1,11 +1,5 @@
-// PostgreSQL access (server only). Replaces the Zite database client.
-import pg from 'pg';
-
-let pool: pg.Pool | undefined;
-export function db() {
-  pool ??= new pg.Pool({ connectionString: process.env.DATABASE_URL, max: 10, idleTimeoutMillis: 30_000 });
-  return pool;
-}
+// Replaces the Zite database client for the one call the public site makes (saving an inquiry).
+import { q } from '../src/lib/db.server';
 
 type InquiryInput = {
   customerName?: string | null; mobile?: string | null; requestType?: string | null; source?: string | null;
@@ -16,7 +10,7 @@ type InquiryInput = {
 export const zite = {
   inquiries: {
     async create({ record: r }: { record: InquiryInput }) {
-      const { rows } = await db().query(
+      const rows = await q<{ id: string }>(
         `INSERT INTO inquiries (customer_name, mobile, request_type, source, product, items, item_count, priced_total, message, status)
          VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,COALESCE($10,'جدید')) RETURNING id`,
         [r.customerName, r.mobile, r.requestType, r.source, r.product ?? null, r.items ?? null, r.itemCount ?? null, r.pricedTotal ?? null, r.message ?? null, r.status ?? null],

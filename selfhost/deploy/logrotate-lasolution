@@ -1,0 +1,9 @@
+/var/log/sites/lasolution.*.log /var/log/nginx/lasolution*.log {
+  weekly
+  rotate 8
+  compress
+  delaycompress
+  missingok
+  notifempty
+  copytruncate
+}
